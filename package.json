@@ -1,0 +1,21 @@
+{
+  "name": "sahil-sharma-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sahil Sharma — UX/UI Designer Portfolio",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx -y serve ."
+  },
+  "keywords": [
+    "portfolio",
+    "ux-ui-design",
+    "user-experience",
+    "interface-design"
+  ],
+  "author": "Sahil Sharma",
+  "license": "MIT",
+  "devDependencies": {
+    "shadcn": "^4.21.0"
+  }
+}

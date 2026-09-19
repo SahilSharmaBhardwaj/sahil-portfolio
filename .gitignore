@@ -1,0 +1,30 @@
+# AI Tooling (internal — not portfolio content)
+.claude/
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment & Build Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Dependencies & Deployment Builds
+node_modules/
+.vercel/
+.next/
+dist/
+build/
+
+# IDE / Editor Settings
+.vscode/settings.json
+.vscode/extensions.json
+.idea/
+*.suo
+*.user
+
+.vercel
+.env*
