@@ -6,41 +6,49 @@
 
 [**Open Sahil’s portfolio →**](https://sahil-portfolio-sigma-flame.vercel.app)
 
-This repository contains the source for Sahil Sharma’s personal portfolio. The site is built as a lightweight, self-contained page with custom typography, interactive WebGL visuals, and responsive layouts.
+This repository contains Sahil Sharma’s personal UX/UI portfolio. It is built with React and TypeScript, with Vite for local development and production builds. The original custom visuals, project interactions, motion preferences, and responsive styling are preserved.
 
-## What’s inside
+## Stack
 
-- **UX/UI portfolio** with a dark, minimal visual direction
-- **Interactive WebGL effects** that respond to pointer movement
-- **Responsive, semantic markup** with keyboard focus states
-- **Reduced-motion support** for visitors who prefer less animation
-- **Social sharing and SEO metadata**
-- **Embedded visual assets and styles** to keep the page self-contained
+- React 19 with TypeScript and TSX
+- Vite for development and bundling
+- Custom CSS and WebGL effects
+- Vercel for hosting
 
 ## Run locally
 
-Open `index.html` in a modern browser, or start a local server:
+Requires Node.js 22.12 or newer.
 
 ```bash
-npm start
+npm install
+npm run dev
 ```
 
-The page will be available at [http://localhost:3000](http://localhost:3000).
+Vite prints the local address after the server starts.
+
+Create a production build with:
+
+```bash
+npm run build
+npm run preview
+```
+
+## Project structure
+
+- `index.html` — Vite document shell
+- `src/main.tsx` — React entry point
+- `src/App.tsx` — typed portfolio component
+- `src/portfolio-markup.html` — existing portfolio content and embedded artwork
+- `src/portfolio.css` — portfolio styles
+- `src/portfolio-runtime.js` — existing carousel, WebGL, dialog, and interaction behavior
+- `vercel.json` — production build and response header configuration
 
 ## Deployment
 
-The production site is hosted on Vercel and connected to this GitHub repository.
+The project is connected to Vercel and builds the Vite output in `dist/`.
 
 - [Open the live portfolio](https://sahil-portfolio-sigma-flame.vercel.app)
 - [View the Vercel project](https://vercel.com/sahilsharma80598-gmailcoms-projects/sahil-portfolio)
-
-## Project files
-
-- `index.html` — portfolio entry point
-- `Sahil-Portfolio-Preview (4) (1).html` — preview build
-- `vercel.json` — Vercel routing and response headers
-- `package.json` — project metadata and local start command
-- `DESIGN.md` — design system notes
 
 ## Contact
 
