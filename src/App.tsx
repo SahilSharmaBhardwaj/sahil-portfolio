@@ -147,7 +147,7 @@ export function App() {
       <Header projectCount={PROJECTS.length} onContactClick={handleEmailClick} />
 
       <main>
-        <Hero isMotionPaused={isMotionPaused} />
+        <Hero isMotionPaused={isMotionPaused} paused={globalPaused} />
         <WorkSection
           selectedProject={selectedProject}
           onSelectProject={handleSelectProject}
