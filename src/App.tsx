@@ -1,4 +1,5 @@
 import { useEffect } from "react";
+import parse from "html-react-parser";
 import portfolioMarkup from "./portfolio-markup.html?raw";
 import portfolioRuntime from "./portfolio-runtime.js?raw";
 import "./portfolio.css";
@@ -23,10 +24,5 @@ export default function App() {
     };
   }, []);
 
-  return (
-    <div
-      className="portfolio-react-root"
-      dangerouslySetInnerHTML={{ __html: portfolioMarkup }}
-    />
-  );
+  return <div className="portfolio-react-root">{parse(portfolioMarkup)}</div>;
 }
