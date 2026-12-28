@@ -22,18 +22,14 @@
   "author": "Sahil Sharma",
   "license": "MIT",
   "dependencies": {
-    "@astryxdesign/cli": "^0.7.36",
-    "@astryxdesign/core": "^0.7.36",
-    "@astryxdesign/theme-neutral": "^0.7.36",
-    "@stylexjs/stylex": "^0.19.2",
-    "react": "^19.1.0",
-    "react-dom": "^19.1.0"
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   },
   "devDependencies": {
-    "@types/react": "^19.1.0",
-    "@types/react-dom": "^19.1.0",
-    "@vitejs/plugin-react": "^4.4.1",
-    "typescript": "^5.8.3",
-    "vite": "^6.3.5"
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
   }
 }

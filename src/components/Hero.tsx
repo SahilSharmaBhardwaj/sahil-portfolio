@@ -1,12 +1,8 @@
 import { useEffect, useRef } from 'react';
-import { Badge } from '@astryxdesign/core/Badge';
-import { Button } from '@astryxdesign/core/Button';
 import { SITE } from '../data/portfolio';
-import { HairlineDraftingLayers } from './HairlineDraftingLayers';
 
 interface HeroProps {
   isMotionPaused: () => boolean;
-  paused: boolean;
 }
 
 interface Dot {
@@ -18,7 +14,7 @@ interface Dot {
   vy: number;
 }
 
-export function Hero({ isMotionPaused, paused }: HeroProps) {
+export function Hero({ isMotionPaused }: HeroProps) {
   const heroRef = useRef<HTMLElement>(null);
   const gridRef = useRef<HTMLDivElement>(null);
   const canvasRef = useRef<HTMLCanvasElement>(null);
@@ -180,36 +176,34 @@ export function Hero({ isMotionPaused, paused }: HeroProps) {
       </div>
       <div className="hero-topline">
         <p className="eyebrow">UX / UI DESIGNER</p>
-        <Badge variant="blue" label="Open to design opportunities" />
+        <span className="availability">
+          <span aria-hidden="true" /> Open to design opportunities
+        </span>
       </div>
       <div className="hero-main">
-        <div className="hero-copy-col">
-          <h1 id="hero-title">
-            <span>Design that</span>
-            <em>
-              makes sense<span className="accent-period">.</span>
-            </em>
-          </h1>
-          <div className="hero-intro">
-            <p>
-              I’m Sahil, a UX/UI designer with a background in development. I work through complex problems to make
-              digital experiences clearer and take ownership from the first question to the final detail.
-            </p>
-            <div className="hero-actions">
-              <Button
-                variant="primary"
-                size="lg"
-                href="#work"
-                label="View selected work"
-                endContent={<span aria-hidden="true">↓</span>}
-              />
-              <a className="text-link" href="#about">
-                About me <span aria-hidden="true">↗</span>
-              </a>
-            </div>
+        <h1 id="hero-title">
+          <span>Design that</span>
+          <em>
+            makes sense<span className="accent-period">.</span>
+          </em>
+        </h1>
+        <div className="hero-intro">
+          <p>
+            I’m Sahil, a UX/UI designer with a background in development. I work through complex problems to make
+            digital experiences clearer and take ownership from the first question to the final detail.
+          </p>
+          <div className="hero-actions">
+            <a className="button" href="#work">
+              <span>View selected work</span>
+              <span className="button-arrow" aria-hidden="true">
+                ↓
+              </span>
+            </a>
+            <a className="text-link" href="#about">
+              About me <span aria-hidden="true">↗</span>
+            </a>
           </div>
         </div>
-        <HairlineDraftingLayers paused={paused} />
       </div>
       <div className="hero-bottom">
         <p>
