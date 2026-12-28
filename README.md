@@ -43,6 +43,12 @@ npm run preview
 - `src/portfolio-runtime.js` — existing carousel, WebGL, dialog, and interaction behavior
 - `vercel.json` — production build and response header configuration
 
+## Branch workflow
+
+- `main` is the production branch connected to the live Vercel deployment.
+- `dev` is the integration branch for portfolio updates.
+- Make changes on `dev`, verify the Vite production build and Vercel preview, then merge a pull request into `main`.
+
 ## Deployment
 
 The project is connected to Vercel and builds the Vite output in `dist/`.
